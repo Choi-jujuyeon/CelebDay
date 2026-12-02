@@ -2,8 +2,9 @@
 
 **받고 싶은 생일 선물을 올리면 친구들이 토큰으로 조금씩 금액을 채워 주고, 함께한 친구들의 이름을 NFT로 남기는 생일 선물 펀딩 서비스**
 
+- **과정** · 멋쟁이사자처럼 블록체인 스쿨 3기 부트캠프 최종 발표
 - **기간** · 2023.06 ~ 07 (3명, 팀 MOTZA)
-- **내 역할** · Design · Full-Stack — 서비스 디자인, React 페이지, Firebase 데이터
+- **내 역할** · UI/UX · Full-Stack — 서비스 디자인, React 페이지, Firebase 데이터
 
 <p align="center"><img src="docs/images/cover.png" alt="CELEBDAY 첫 화면" width="760"></p>
 
@@ -21,12 +22,10 @@
 
 ## 2. 내가 맡은 일
 
-**서비스 디자인 전체를 맡고, 팀원들과 함께 React 페이지와 Firebase 데이터를 만들었다.**
+**서비스의 UI/UX 디자인 전체를 맡고, 팀원들과 함께 React 페이지와 Firebase 데이터를 만들었다.**
 
-- **디자인** · 서비스에 쓰인 이미지와 3D 애니메이션(Spline), 메인 · 커버 페이지, 모달과 버튼, 전체 페이지 디자인을 만들었다.
+- **UI/UX 디자인** · 서비스에 쓰인 이미지와 3D 애니메이션(Spline), 메인 · 커버 페이지, 모달과 버튼, 전체 페이지 디자인을 만들었다.
 - **Full-Stack** · React(Next.js)로 페이지를 구성하고, Firebase에 회원가입 정보와 선물 정보를 저장했다.
-
-<p align="center"><img src="docs/images/roles.png" alt="팀원 역할 분배 — 이현진 PM · Full-Stack, 박범진 Contract · PM · Full-Stack, 최주연 Design · Full-Stack" width="760"></p>
 
 ---
 
@@ -65,7 +64,7 @@
 |---|---|---|
 | 이현진 | PM · Full-Stack | 서비스 흐름, 기능 상세, UX |
 | 박범진 | Contract · PM · Full-Stack | 토큰 구매, NFT 발행 등 컨트랙트 |
-| 최주연 | Design · Full-Stack | 이미지, 애니메이션, 페이지 디자인 |
+| 최주연 | UI/UX · Full-Stack | 이미지, 애니메이션, 페이지 디자인 |
 
 > 저장소의 커밋은 팀원 한 명의 계정으로 올라가 있다.
 
