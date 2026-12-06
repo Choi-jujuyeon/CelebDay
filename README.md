@@ -71,16 +71,16 @@
 <details>
 <summary><b>발표 자료 (11장)</b></summary>
 
-![](https://github.com/MotJa-Team/MotJa-Project/assets/107535534/bd772948-87ae-4892-8f67-be823e79d03d)
-![](https://github.com/MotJa-Team/MotJa-Project/assets/107535534/61820dce-c903-490c-b56b-9a70982e38ea)
-![](https://github.com/MotJa-Team/MotJa-Project/assets/107535534/e2e92c07-b782-4c00-933e-f9bf410e18f7)
-![](https://github.com/MotJa-Team/MotJa-Project/assets/107535534/89817046-9599-481b-adae-c7c88ca45d2e)
-![](https://github.com/MotJa-Team/MotJa-Project/assets/107535534/0bbe139c-2afa-4a70-9fdc-505c993425d0)
-![](https://github.com/MotJa-Team/MotJa-Project/assets/107535534/4b328e40-f7a7-4d65-bf4e-765b5bf067e7)
-![](https://github.com/MotJa-Team/MotJa-Project/assets/107535534/79a59853-7d59-4008-adc4-9cde4cc5ac3d)
-![](https://github.com/MotJa-Team/MotJa-Project/assets/107535534/ca214e73-43b5-4bb0-b413-0b84b55c4b45)
-![](https://github.com/MotJa-Team/MotJa-Project/assets/107535534/571acd37-38c5-4f1e-b5e9-1540ced60ae7)
-![](https://github.com/MotJa-Team/MotJa-Project/assets/107535534/07ee6f1a-c48d-4a7a-b5a4-aadaf525f51b)
-![](https://github.com/MotJa-Team/MotJa-Project/assets/107535534/dc4c878d-b0dd-430f-90e4-1d93d5713c66)
+![CELEBDAY 발표 자료 1/11](https://github.com/MotJa-Team/MotJa-Project/assets/107535534/bd772948-87ae-4892-8f67-be823e79d03d)
+![CELEBDAY 발표 자료 2/11](https://github.com/MotJa-Team/MotJa-Project/assets/107535534/61820dce-c903-490c-b56b-9a70982e38ea)
+![CELEBDAY 발표 자료 3/11](https://github.com/MotJa-Team/MotJa-Project/assets/107535534/e2e92c07-b782-4c00-933e-f9bf410e18f7)
+![CELEBDAY 발표 자료 4/11](https://github.com/MotJa-Team/MotJa-Project/assets/107535534/89817046-9599-481b-adae-c7c88ca45d2e)
+![CELEBDAY 발표 자료 5/11](https://github.com/MotJa-Team/MotJa-Project/assets/107535534/0bbe139c-2afa-4a70-9fdc-505c993425d0)
+![CELEBDAY 발표 자료 6/11](https://github.com/MotJa-Team/MotJa-Project/assets/107535534/4b328e40-f7a7-4d65-bf4e-765b5bf067e7)
+![CELEBDAY 발표 자료 7/11](https://github.com/MotJa-Team/MotJa-Project/assets/107535534/79a59853-7d59-4008-adc4-9cde4cc5ac3d)
+![CELEBDAY 발표 자료 8/11](https://github.com/MotJa-Team/MotJa-Project/assets/107535534/ca214e73-43b5-4bb0-b413-0b84b55c4b45)
+![CELEBDAY 발표 자료 9/11](https://github.com/MotJa-Team/MotJa-Project/assets/107535534/571acd37-38c5-4f1e-b5e9-1540ced60ae7)
+![CELEBDAY 발표 자료 10/11](https://github.com/MotJa-Team/MotJa-Project/assets/107535534/07ee6f1a-c48d-4a7a-b5a4-aadaf525f51b)
+![CELEBDAY 발표 자료 11/11](https://github.com/MotJa-Team/MotJa-Project/assets/107535534/dc4c878d-b0dd-430f-90e4-1d93d5713c66)
 
 </details>
